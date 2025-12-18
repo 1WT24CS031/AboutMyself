@@ -1,0 +1,11 @@
+Title : Ms
+Full Name : Suhana
+USN : 1WT24CS031
+Semester : Third
+Section : A
+Branch : Computer Science
+year of Admission : 2024
+College Name : GITW
+SSLC : Shashikala Vidya Mandir English Medium School
+PUC : Morarji Desai Residential Pu College
+UG Degree : 2nd year BE
