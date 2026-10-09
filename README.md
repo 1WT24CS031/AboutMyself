@@ -1,10 +1,27 @@
-Title : Ms
-Full Name : Suhana
-USN : 1WT24CS031
-Semester : Third 
-Section : A
-Subject Name : Project Management With GIT
-Subject code : BCS358C
-Academic Year : 2025-2026
-Moblie No : 9007345485
-My Date of Joining to GITW : 24-sep-2024
+# About Myself 👋
+
+## Hi, I'm Suhana!
+
+🎓 Computer Science Engineering Student
+
+### About Me
+
+* 💻 Interested in Python programming and software development.
+* 🐍 Passionate about improving my coding and problem-solving skills.
+* 📚 Completed a course covering Data Structures and Algorithms (DSA).
+* 🤖 Interested in Artificial Intelligence and Machine Learning.
+* 🚀 Aspiring Python Developer.
+
+### Skills
+
+* **Programming:** Python
+* **Tools:** Git and GitHub
+* **Concepts:** Data Structures and Algorithms
+
+### My Goal 🎯
+
+To strengthen my programming knowledge, build practical projects, and grow as a software developer.
+
+Thanks for visiting my profile! 😊
+
+
